@@ -1,0 +1,28 @@
+<Window x:Class="MediaManager.Views.ImageViewerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Image Viewer"
+        Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#1a1a2e"
+        KeyDown="Window_KeyDown">
+    <Grid>
+        <Image x:Name="ImageDisplay"
+               Stretch="Uniform"
+               RenderOptions.BitmapScalingMode="HighQuality"/>
+        
+        <Button Content="×" 
+                HorizontalAlignment="Right"
+                VerticalAlignment="Top"
+                Margin="10"
+                Click="Close_Click"
+                FontSize="24"
+                FontWeight="Bold"
+                Width="40" Height="40"
+                Background="#80000000"
+                Foreground="#eaeaea"
+                BorderThickness="0"
+                Cursor="Hand"/>
+    </Grid>
+</Window>
+

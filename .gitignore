@@ -1,0 +1,41 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.DotSettings
+*.DotSettings.user
+
+## Rider / VS / VS Code
+.idea/
+.vs/
+.vscode/
+
+## Build / publish output
+**/bin/
+**/obj/
+**/publish/
+
+## Logs and temp
+*.log
+*.tmp
+*.bak
+*.swp
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Packages
+packages/
+*.nupkg
+
+## SQLite / app data (local user data)
+*.db
+*.db-wal
+*.db-shm
+
